@@ -122,7 +122,7 @@ npm install @solana/web3.js @solana/spl-token @metaplex-foundation/js nft.storag
 
 ### IPFS Storage
 - **Provider**: NFT.Storage
-- **API Key**: `265b6e29.1be5b5c62fe34fd7a42d3b37b75a6c9b`
+- **API Key**: set `NFT_STORAGE_API_KEY` in `.env.local` (not committed)
 - **Storage**: Permanent, decentralized
 - **Cost**: Free
 
